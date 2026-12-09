@@ -7,15 +7,15 @@ Muse 满血版 AGENTS.md：主动性学习＋并行派遣＋记忆自整理，�
 ## 里面有什么
 
 - `AGENTS.md` —— 全局规则，只管「什么时候」：核心规则（时效性、服从度）、并行派遣、主动性学习、记忆整理、隐私防火墙五块
-- `skills/active-learning/` —— 主动性学习：被触发后「怎么学」的完整流程
-- `skills/memory-curator/` —— 记忆整理：把流水账归类成方法、规矩、决策、收藏
+- `custom-skills/active-learning/` —— 主动性学习：被触发后「怎么学」的完整流程
+- `custom-skills/memory-curator/` —— 记忆整理：把流水账归类成方法、规矩、决策、收藏
 
 AGENTS.md 管触发，skill 管执行，两边分工，不重叠。
 
 ## 怎么装
 
 1. 把 `AGENTS.md` 放进家目录
-2. 把 `skills/` 下的两个 skill 放进工作区的 `custom-skills` 文件夹——自己装的技能都放这里；系统自带的 skills 目录是官方的，只读、还会被更新覆盖，别往里放
+2. 把 `custom-skills/` 里的两个 skill 连文件夹放进工作区的 `custom-skills/`——仓库里的文件夹名和 Muse 实际用的完全一致，照原样搬，不用改名——自己装的技能都放这里；系统自带的 skills 目录是官方的，只读、还会被更新覆盖，别往里放
 3. 跟 Muse 说一句「读一下 AGENTS.md，以后按它办事」
 
 ```
