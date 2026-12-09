@@ -38,6 +38,6 @@ AGENTS.md 管触发，skill 管执行，两边分工，不重叠。
 
 ## 许可证
 
-PolyForm Noncommercial 1.0.0：个人免费使用，禁止商业使用。见 `LICENSE`。
+MIT License，见 `LICENSE`。
 
 作者：HoneyBiu（X）/ Rick-newbit（GitHub）
