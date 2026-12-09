@@ -24,8 +24,11 @@ AGENTS.md 管触发，skill 管执行，两边分工，不重叠。
 ├── AGENTS.md
 ├── MEMORY.md            # 路由表 + 流水账（仓库附空白模板）
 ├── memory/scenes/       # 大类文件（仓库附空白模板）
-│   ├── 方法.md
+│   ├── 用户.md
 │   ├── 规矩.md
+│   ├── 方法.md
+│   ├── 信息.md
+│   ├── 事项.md
 │   ├── 决策.md
 │   └── 收藏.md
 └── workspace/custom-skills/
