@@ -15,7 +15,7 @@ AGENTS.md 管触发，skill 管执行，两边分工，不重叠。
 
 ## 怎么装
 
-1. 把 `AGENTS.md` 和 `MEMORY.md` 放进家目录
+1. 把 `AGENTS.md`、`MEMORY.md` 和 `memory/` 文件夹放进家目录（scenes 里是四个大类的空白模板，写着各自的格式和例子）
 2. 把 `custom-skills/` 里的两个 skill 连文件夹放进工作区的 `custom-skills/`——仓库里的文件夹名和 Muse 实际用的完全一致，照原样搬，不用改名——自己装的技能都放这里；系统自带的 skills 目录是官方的，只读、还会被更新覆盖，别往里放
 3. 跟 Muse 说一句「读一下 AGENTS.md，以后按它办事」
 
@@ -23,7 +23,11 @@ AGENTS.md 管触发，skill 管执行，两边分工，不重叠。
 <家目录>/
 ├── AGENTS.md
 ├── MEMORY.md            # 路由表 + 流水账（仓库附空白模板）
-├── memory/scenes/       # 大类文件：规矩、方法、决策、收藏……
+├── memory/scenes/       # 大类文件（仓库附空白模板）
+│   ├── 方法.md
+│   ├── 规矩.md
+│   ├── 决策.md
+│   └── 收藏.md
 └── workspace/custom-skills/
     ├── active-learning/SKILL.md
     └── memory-curator/SKILL.md
