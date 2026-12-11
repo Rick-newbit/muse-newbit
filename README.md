@@ -89,4 +89,4 @@ AI 记性差，根源不在记不住，在记成一锅粥。记了一大堆，�
 
 MIT License，见 `LICENSE`。
 
-作者：HoneyBiu（X）/ Rick-newbit（GitHub）
+作者：[HoneyBiu](https://x.com/HoneyBiu)（X）/ [Rick-newbit](https://github.com/Rick-newbit)（GitHub）

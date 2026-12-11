@@ -91,4 +91,4 @@ github.com/Rick-newbit/muse-newbit のフルスペック AGENTS をインスト�
 
 MIT License。`LICENSE` を参照。
 
-作者：HoneyBiu（X）/ Rick-newbit（GitHub）
+作者：[HoneyBiu](https://x.com/HoneyBiu)（X）/ [Rick-newbit](https://github.com/Rick-newbit)（GitHub）
