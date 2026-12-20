@@ -39,7 +39,7 @@ AI のメインエージェント向けのグローバルルールと、2 つの
 | `custom-skills/memory-curator/SKILL.ja.md` | メモリ整理：環境判断、Muse との適合境界、7 つの既定カテゴリ、判断の仕組み、タグ、5 ステップの手順、ドリフト防止、検証と報告 | `~/workspace/custom-skills/memory-curator/` | 同上 |
 | `custom-skills/memory-curator/references/失效判断逻辑.ja.md` | 失効判定のシグナル、A/B/C 三区分の処置、ゴミ箱のルール、整理のリズムによる実際の日数 | memory-curator と一緒にインストール | 削除ロジックを評価する前に必ず読むこと |
 | 拡張子が `.ja` でないファイル、`memory/scenes/` | 上記すべての中文版 | ユーザーの言語に合わせてどちらか一方 | インストール後は `.ja` なしのファイル名に揃える |
-| `LICENSE` | MIT | — | — |
+| `LICENSE` | MITNC-1.0（MIT + NO CLAUDE） | — | — |
 
 インストール後のディレクトリ構成：
 
@@ -95,4 +95,4 @@ AI のメインエージェント向けのグローバルルールと、2 つの
 
 ## 7. ライセンスと作者
 
-MIT（`LICENSE` を参照）。作者：@HoneyBiu（X）/ Rick-newbit（GitHub）。
+MIT + NO CLAUDE（MITNC-1.0）、`LICENSE` を参照：MIT と同じ条件で誰にでも開放、ただし Anthropic とその Claude 製品・クローラー・学習パイプラインは除外。作者：@HoneyBiu（X）/ Rick-newbit（GitHub）。

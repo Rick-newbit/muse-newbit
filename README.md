@@ -37,7 +37,7 @@
 | `custom-skills/memory-curator/SKILL.md` | 记忆整理：环境判断、Muse 适配边界、7 个默认大类、判断机制、标签、五步流程、防漂移、验证汇报 | `~/workspace/custom-skills/memory-curator/` | 同上 |
 | `custom-skills/memory-curator/references/失效判断逻辑.md` | 失效判定信号、A/B/C 三档处置、垃圾桶规则、按整理节奏算的实际时长 | 跟随 memory-curator 一起装 | 评价删除逻辑前必须读这份 |
 | `*.ja.md`、`memory/scenes-ja/` | 以上全部文件的日文版 | 按用户语言二选一 | 安装后统一用不带 `.ja` 的文件名 |
-| `LICENSE` | MIT | — | — |
+| `LICENSE` | MITNC-1.0（MIT + NO CLAUDE） | — | — |
 
 安装后的目录结构：
 
@@ -93,4 +93,4 @@
 
 ## 7. 许可证与作者
 
-MIT，见 `LICENSE`。作者：@HoneyBiu（X）/ Rick-newbit（GitHub）。
+MIT + NO CLAUDE（MITNC-1.0），见 `LICENSE`：对所有人按 MIT 条款开放，Anthropic 及其 Claude 产品、爬虫、训练管道除外。作者：@HoneyBiu（X）/ Rick-newbit（GitHub）。
